@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Table project</title>
+  </head>
+  <body>
+    <!-- project 1 Time Table view -->
+    <!-- learning use of table head and table body -->
+    <!-- first row and first column are always headings so  -->
+    <table border cellpadding="16px">
+      <!-- thead tag is an update and smarter alternative to make table head which we make earlier like this  -->
+      <!-- table head -->
+      <thead>
+        <tr>
+          <th colspan="8">Time Table</th>
+        </tr>
+        <tr>
+          <th>Day/Lec</th>
+          <th>
+            Prayer <br />
+            08:30 - 09:00
+          </th>
+          <th>
+            I <br />
+            09:00 - 09:30
+          </th>
+          <th>
+            II <br />
+            09:30 - 10:30
+          </th>
+          <th>
+            III <br />
+            10:30 - 11:30
+          </th>
+          <th>
+            Lunch <br />
+            12:30 - 01:00
+          </th>
+          <th>
+            IV <br />
+            11:30 - 12:30
+          </th>
+          <th>
+            V <br />
+            01:00 - 02:00
+          </th>
+        </tr>
+      </thead>
+      <!-- table body -->
+      <tbody>
+        <tr>
+          <td>Monday</td>
+          <td rowspan="6">Prayer</td>
+          <td rowspan="5">Maths</td>
+          <td rowspan="1">Sanskrit</td>
+          <td rowspan="5">Social Studies</td>
+          <td rowspan="5">Lunch</td>
+          <td rowspan="5">English</td>
+          <td rowspan="4">Hindi</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td rowspan="5">Science</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Sanskrit</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>Sanskrit</td>
+          <td>Sanskrit</td>
+          <td colspan="3">No Lecture half day</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
